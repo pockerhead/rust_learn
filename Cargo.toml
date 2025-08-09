@@ -1,0 +1,6 @@
+[package]
+name = "hello"
+
+[dependencies]
+anyhow = "1.0"
+rayon = "1.10.0"
